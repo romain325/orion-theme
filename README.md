@@ -59,3 +59,4 @@ Each folder has a `USAGE.md` with setup steps.
 - [lazygit](lazygit/USAGE.md): `lazygit/orion.yml`, `lazygit/pif.yml`
 - [bat](bat/USAGE.md): `bat/Orion.tmTheme`, `bat/Pif.tmTheme`
 - [delta](delta/USAGE.md): `delta/orion.gitconfig`, `delta/pif.gitconfig` (needs bat port)
+- [nvim](nvim/USAGE.md): `:colorscheme orion` / `:colorscheme pif`, folder `nvim/` on the runtimepath
