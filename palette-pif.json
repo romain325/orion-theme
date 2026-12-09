@@ -1,0 +1,50 @@
+{
+  "name": "Pif",
+  "variant": "light",
+  "base": {
+    "dawn-white": "#fbf8fc",
+    "pearl": "#efe8f3",
+    "lilac-haze": "#ddd2e8",
+    "night-ink": "#2a2230",
+    "ash-violet": "#625873",
+    "smoke-violet": "#5b5371",
+    "veil-lilac": "#8277a5",
+    "nebula-mist": "#b9aec9",
+    "reflection-blue": "#2f608e",
+    "trapezium-blue": "#368ec4",
+    "mauve-dusk": "#853b53",
+    "hydrogen-deep": "#c2357e",
+    "rose-flare": "#d4559a"
+  },
+  "extended": {
+    "garnet": "#c23652",
+    "ember-red": "#d9566f",
+    "moss": "#3d7a50",
+    "fern": "#4f9064",
+    "ochre": "#94661c",
+    "amber": "#ad7a26",
+    "teal": "#237a88",
+    "lagoon": "#2f8fa0"
+  },
+  "ui": {
+    "background": "dawn-white",
+    "surface": "pearl",
+    "border": "lilac-haze",
+    "foreground": "night-ink",
+    "muted": "ash-violet",
+    "dim": "veil-lilac",
+    "selection": "lilac-haze",
+    "cursor": "hydrogen-deep",
+    "accent": "hydrogen-deep",
+    "accent-alt": "reflection-blue",
+    "link": "reflection-blue",
+    "error": "garnet",
+    "warning": "ochre",
+    "success": "moss",
+    "info": "teal"
+  },
+  "ansi": [
+    "night-ink", "garnet", "moss", "ochre", "reflection-blue", "hydrogen-deep", "teal", "veil-lilac",
+    "smoke-violet", "ember-red", "fern", "amber", "trapezium-blue", "rose-flare", "lagoon", "nebula-mist"
+  ]
+}

@@ -1,0 +1,26 @@
+# Orion theme for delta. Include from ~/.gitconfig:
+#   [include]
+#       path = ~/perso/orion-theme/delta/orion.gitconfig
+# Needs the Orion bat theme in bat's cache (see ../bat).
+[delta]
+	dark = true
+	syntax-theme = Orion
+	plus-style = syntax "#24332a"
+	plus-emph-style = syntax "#34503f"
+	minus-style = syntax "#3a1f2b"
+	minus-emph-style = syntax "#5e2a40"
+	line-numbers-plus-style = "#7fae8e"
+	line-numbers-minus-style = "#d9566f"
+	line-numbers-zero-style = "#5b5371"
+	line-numbers-left-style = "#433a4a"
+	line-numbers-right-style = "#433a4a"
+	file-style = "#e671ae" bold
+	file-decoration-style = "#e671ae" ul
+	hunk-header-style = file line-number syntax
+	hunk-header-decoration-style = "#5b5371" box
+	hunk-header-file-style = "#e0a5d0"
+	hunk-header-line-number-style = "#8277a5"
+	commit-style = "#d6a96b" bold
+	commit-decoration-style = "#d6a96b" box
+	blame-palette = "#211b1e #2a2228 #2e2630"
+	zero-style = syntax

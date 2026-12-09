@@ -1,0 +1,43 @@
+:root {
+  /* base */
+  --void: #211b1e;
+  --dust-lane: #433a4a;
+  --smoke-violet: #5b5371;
+  --veil-lilac: #8277a5;
+  --reflection-blue: #2f608e;
+  --trapezium-blue: #368ec4;
+  --mauve-dusk: #853b53;
+  --rose-gas: #a84a75;
+  --hydrogen-pink: #e671ae;
+  --core-blush: #e0a5d0;
+
+  /* extended */
+  --starlight: #ece4f2;
+  --nebula-mist: #b9aec9;
+  --ember-red: #d9566f;
+  --flare-red: #f07c94;
+  --oxygen-green: #7fae8e;
+  --aurora-green: #a3d1b0;
+  --sulfur-gold: #d6a96b;
+  --corona-gold: #f0c890;
+  --ion-cyan: #4fa8b8;
+  --comet-cyan: #86cfdb;
+  --nova-blue: #6fb4e0;
+
+  /* ui roles */
+  --bg: var(--void);
+  --surface: var(--dust-lane);
+  --border: var(--smoke-violet);
+  --fg: var(--starlight);
+  --muted: var(--nebula-mist);
+  --dim: var(--veil-lilac);
+  --selection: var(--smoke-violet);
+  --cursor: var(--hydrogen-pink);
+  --accent: var(--hydrogen-pink);
+  --accent-alt: var(--trapezium-blue);
+  --link: var(--trapezium-blue);
+  --error: var(--ember-red);
+  --warning: var(--sulfur-gold);
+  --success: var(--oxygen-green);
+  --info: var(--ion-cyan);
+}

@@ -1,0 +1,31 @@
+# Pif (light Orion) theme for lazygit: paste under the top-level `gui:` key of ~/.config/lazygit/config.yml
+gui:
+  theme:
+    activeBorderColor:
+      - "#c2357e"
+      - bold
+    inactiveBorderColor:
+      - "#b9aec9"
+    searchingActiveBorderColor:
+      - "#2f608e"
+      - bold
+    optionsTextColor:
+      - "#8277a5"
+    selectedLineFgColor:
+      - bold
+    selectedLineBgColor:
+      - "#ddd2e8"
+    inactiveViewSelectedLineBgColor:
+      - "#efe8f3"
+    cherryPickedCommitFgColor:
+      - "#fbf8fc"
+    cherryPickedCommitBgColor:
+      - "#237a88"
+    markedBaseCommitFgColor:
+      - "#fbf8fc"
+    markedBaseCommitBgColor:
+      - "#94661c"
+    unstagedChangesColor:
+      - "#c23652"
+    defaultFgColor:
+      - "#2a2230"

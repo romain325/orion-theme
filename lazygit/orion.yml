@@ -1,0 +1,31 @@
+# Orion theme for lazygit: paste under the top-level `gui:` key of ~/.config/lazygit/config.yml
+gui:
+  theme:
+    activeBorderColor:
+      - "#e671ae"
+      - bold
+    inactiveBorderColor:
+      - "#5b5371"
+    searchingActiveBorderColor:
+      - "#368ec4"
+      - bold
+    optionsTextColor:
+      - "#8277a5"
+    selectedLineFgColor:
+      - bold
+    selectedLineBgColor:
+      - "#433a4a"
+    inactiveViewSelectedLineBgColor:
+      - "#2e2630"
+    cherryPickedCommitFgColor:
+      - "#211b1e"
+    cherryPickedCommitBgColor:
+      - "#4fa8b8"
+    markedBaseCommitFgColor:
+      - "#211b1e"
+    markedBaseCommitBgColor:
+      - "#d6a96b"
+    unstagedChangesColor:
+      - "#d9566f"
+    defaultFgColor:
+      - "#ece4f2"

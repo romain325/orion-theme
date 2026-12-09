@@ -1,0 +1,26 @@
+# Pif (light Orion) theme for delta. Include from ~/.gitconfig instead of orion.gitconfig, not both:
+#   [include]
+#       path = ~/perso/orion-theme/delta/pif.gitconfig
+# Needs the Pif bat theme in bat's cache (see ../bat).
+[delta]
+	light = true
+	syntax-theme = Pif
+	plus-style = syntax "#e4f1e7"
+	plus-emph-style = syntax "#c5e2cd"
+	minus-style = syntax "#f9e3e8"
+	minus-emph-style = syntax "#f1c4d0"
+	line-numbers-plus-style = "#3d7a50"
+	line-numbers-minus-style = "#c23652"
+	line-numbers-zero-style = "#8277a5"
+	line-numbers-left-style = "#ddd2e8"
+	line-numbers-right-style = "#ddd2e8"
+	file-style = "#c2357e" bold
+	file-decoration-style = "#c2357e" ul
+	hunk-header-style = file line-number syntax
+	hunk-header-decoration-style = "#b9aec9" box
+	hunk-header-file-style = "#853b53"
+	hunk-header-line-number-style = "#8277a5"
+	commit-style = "#94661c" bold
+	commit-decoration-style = "#94661c" box
+	blame-palette = "#fbf8fc #f6f1f8 #efe8f3"
+	zero-style = syntax
