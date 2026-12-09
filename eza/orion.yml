@@ -1,0 +1,103 @@
+# Orion theme for eza (theme.yml). Hex values from ../palette.json.
+colourful: true
+
+filekinds:
+  normal: {foreground: "#ece4f2"}           # starlight
+  directory: {foreground: "#368ec4", is_bold: true}  # trapezium-blue
+  symlink: {foreground: "#4fa8b8"}          # ion-cyan
+  pipe: {foreground: "#d6a96b"}             # sulfur-gold
+  block_device: {foreground: "#f0c890", is_bold: true}  # corona-gold
+  char_device: {foreground: "#d6a96b"}      # sulfur-gold
+  socket: {foreground: "#e671ae"}           # hydrogen-pink
+  special: {foreground: "#a84a75"}          # rose-gas
+  executable: {foreground: "#7fae8e", is_bold: true}  # oxygen-green
+  mount_point: {foreground: "#368ec4", is_bold: true, is_underline: true}
+
+perms:
+  user_read: {foreground: "#f0c890", is_bold: true}
+  user_write: {foreground: "#f07c94", is_bold: true}
+  user_execute_file: {foreground: "#a3d1b0", is_bold: true, is_underline: true}
+  user_execute_other: {foreground: "#a3d1b0", is_bold: true}
+  group_read: {foreground: "#d6a96b"}
+  group_write: {foreground: "#d9566f"}
+  group_execute: {foreground: "#7fae8e"}
+  other_read: {foreground: "#d6a96b"}
+  other_write: {foreground: "#d9566f"}
+  other_execute: {foreground: "#7fae8e"}
+  special_user_file: {foreground: "#e671ae"}
+  special_other: {foreground: "#a84a75"}
+  attribute: {foreground: "#b9aec9"}
+
+# Size grows from muted to hot: bytes, kilo, mega, giga, huge.
+size:
+  major: {foreground: "#7fae8e"}
+  minor: {foreground: "#a3d1b0"}
+  number_byte: {foreground: "#b9aec9"}
+  number_kilo: {foreground: "#7fae8e"}
+  number_mega: {foreground: "#d6a96b"}
+  number_giga: {foreground: "#e671ae"}
+  number_huge: {foreground: "#d9566f", is_bold: true}
+  unit_byte: {foreground: "#8277a5"}
+  unit_kilo: {foreground: "#7fae8e"}
+  unit_mega: {foreground: "#d6a96b"}
+  unit_giga: {foreground: "#e671ae"}
+  unit_huge: {foreground: "#d9566f"}
+
+users:
+  user_you: {foreground: "#f0c890", is_bold: true}
+  user_root: {foreground: "#d9566f", is_bold: true}
+  user_other: {foreground: "#b9aec9"}
+  group_yours: {foreground: "#d6a96b"}
+  group_root: {foreground: "#d9566f"}
+  group_other: {foreground: "#8277a5"}
+
+links:
+  normal: {foreground: "#f07c94", is_bold: true}
+  multi_link_file: {foreground: "#211b1e", background: "#f07c94"}
+
+git:
+  new: {foreground: "#7fae8e"}
+  modified: {foreground: "#d6a96b"}
+  deleted: {foreground: "#d9566f"}
+  renamed: {foreground: "#e671ae"}
+  ignored: {foreground: "#5b5371"}
+  conflicted: {foreground: "#f07c94", is_bold: true}
+
+git_repo:
+  branch_main: {foreground: "#7fae8e"}
+  branch_other: {foreground: "#e671ae"}
+  git_clean: {foreground: "#7fae8e"}
+  git_dirty: {foreground: "#d6a96b"}
+
+security_context:
+  none: {foreground: "#b9aec9"}
+  selinux:
+    colon: {foreground: "#5b5371"}
+    user: {foreground: "#368ec4"}
+    role: {foreground: "#a84a75"}
+    typ: {foreground: "#4fa8b8"}
+    range: {foreground: "#e0a5d0"}
+
+file_type:
+  image: {foreground: "#e671ae"}
+  video: {foreground: "#a84a75"}
+  music: {foreground: "#e0a5d0"}
+  crypto: {foreground: "#f0c890"}
+  document: {foreground: "#6fb4e0"}
+  compressed: {foreground: "#f07c94"}
+  temp: {foreground: "#5b5371"}
+  compiled: {foreground: "#8277a5"}
+  build: {foreground: "#d6a96b", is_bold: true, is_underline: true}
+  source: {foreground: "#86cfdb"}
+
+punctuation: {foreground: "#5b5371"}
+date: {foreground: "#6fb4e0"}
+inode: {foreground: "#8277a5"}
+blocks: {foreground: "#4fa8b8"}
+header: {foreground: "#ece4f2", is_underline: true}
+octal: {foreground: "#e671ae"}
+flags: {foreground: "#e0a5d0"}
+symlink_path: {foreground: "#86cfdb"}
+control_char: {foreground: "#f07c94"}
+broken_symlink: {foreground: "#d9566f"}
+broken_path_overlay: {is_underline: true}

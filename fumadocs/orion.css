@@ -1,0 +1,65 @@
+/* Orion for Fumadocs UI: Pif as light mode, Orion as dark mode (.dark).
+   Replaces `fumadocs-ui/css/neutral.css`; import before `fumadocs-ui/css/preset.css`. */
+@import 'fumadocs-ui/css/lib/default-colors.css';
+
+/* Pif (light) */
+@theme {
+  --color-fd-background: #fbf8fc;
+  --color-fd-foreground: #2a2230;
+  --color-fd-muted: #efe8f3;
+  --color-fd-muted-foreground: #625873;
+  --color-fd-popover: #fbf8fc;
+  --color-fd-popover-foreground: #2a2230;
+  --color-fd-card: #efe8f3;
+  --color-fd-card-foreground: #2a2230;
+  --color-fd-border: #ddd2e8;
+  --color-fd-primary: #c2357e;
+  --color-fd-primary-foreground: #fbf8fc;
+  --color-fd-secondary: #efe8f3;
+  --color-fd-secondary-foreground: #2a2230;
+  --color-fd-accent: #ddd2e8;
+  --color-fd-accent-foreground: #2a2230;
+  --color-fd-ring: #c2357e;
+}
+
+@theme static {
+  --color-fd-info: #237a88;
+  --color-fd-warning: #94661c;
+  --color-fd-error: #c23652;
+  --color-fd-success: #3d7a50;
+  --color-fd-idea: #ad7a26;
+  --color-fd-diff-remove: color-mix(in srgb, #c23652 12%, transparent);
+  --color-fd-diff-remove-symbol: #c23652;
+  --color-fd-diff-add: color-mix(in srgb, #3d7a50 12%, transparent);
+  --color-fd-diff-add-symbol: #3d7a50;
+}
+
+/* Orion (dark). Palette has no shade between void and dust-lane, so surfaces mix the two. */
+.dark {
+  --color-fd-background: #211b1e;
+  --color-fd-foreground: #ece4f2;
+  --color-fd-muted: color-mix(in srgb, #433a4a 40%, #211b1e);
+  --color-fd-muted-foreground: #b9aec9;
+  --color-fd-popover: color-mix(in srgb, #433a4a 55%, #211b1e);
+  --color-fd-popover-foreground: #ece4f2;
+  --color-fd-card: color-mix(in srgb, #433a4a 40%, #211b1e);
+  --color-fd-card-foreground: #ece4f2;
+  --color-fd-border: color-mix(in srgb, #5b5371 50%, transparent);
+  --color-fd-primary: #e671ae;
+  --color-fd-primary-foreground: #211b1e;
+  --color-fd-secondary: #433a4a;
+  --color-fd-secondary-foreground: #ece4f2;
+  --color-fd-accent: color-mix(in srgb, #5b5371 45%, transparent);
+  --color-fd-accent-foreground: #ece4f2;
+  --color-fd-ring: #e671ae;
+
+  --color-fd-info: #4fa8b8;
+  --color-fd-warning: #d6a96b;
+  --color-fd-error: #d9566f;
+  --color-fd-success: #7fae8e;
+  --color-fd-idea: #f0c890;
+  --color-fd-diff-remove: color-mix(in srgb, #d9566f 15%, transparent);
+  --color-fd-diff-remove-symbol: #f07c94;
+  --color-fd-diff-add: color-mix(in srgb, #7fae8e 15%, transparent);
+  --color-fd-diff-add-symbol: #a3d1b0;
+}

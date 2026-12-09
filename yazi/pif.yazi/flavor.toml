@@ -1,0 +1,112 @@
+# Pif (light) flavor for yazi. Keys from the yazi 25.5.31 preset; unset keys (icons...) keep yazi defaults.
+"$schema" = "https://yazi-rs.github.io/schemas/theme.json"
+
+[mgr]
+cwd = { fg = "#2f608e", bold = true }
+
+hovered         = { bg = "#ddd2e8", bold = true }
+preview_hovered = { bg = "#ddd2e8" }
+
+find_keyword  = { fg = "#94661c", bold = true, italic = true, underline = true }
+find_position = { fg = "#c2357e", bold = true, italic = true }
+
+symlink_target = { fg = "#237a88", italic = true }
+
+marker_copied   = { fg = "#3d7a50", bg = "#3d7a50" }
+marker_cut      = { fg = "#c23652", bg = "#c23652" }
+marker_marked   = { fg = "#237a88", bg = "#237a88" }
+marker_selected = { fg = "#94661c", bg = "#94661c" }
+
+count_copied   = { fg = "#fbf8fc", bg = "#3d7a50" }
+count_cut      = { fg = "#fbf8fc", bg = "#c23652" }
+count_selected = { fg = "#fbf8fc", bg = "#94661c" }
+
+border_style = { fg = "#8277a5" }
+
+[tabs]
+active   = { fg = "#fbf8fc", bg = "#c2357e", bold = true }
+inactive = { fg = "#625873", bg = "#efe8f3" }
+
+[mode]
+normal_main = { fg = "#fbf8fc", bg = "#c2357e", bold = true }
+normal_alt  = { fg = "#c2357e", bg = "#efe8f3" }
+select_main = { fg = "#fbf8fc", bg = "#2f608e", bold = true }
+select_alt  = { fg = "#2f608e", bg = "#efe8f3" }
+unset_main  = { fg = "#fbf8fc", bg = "#c23652", bold = true }
+unset_alt   = { fg = "#c23652", bg = "#efe8f3" }
+
+[status]
+perm_sep        = { fg = "#8277a5" }
+perm_type       = { fg = "#2f608e" }
+perm_read       = { fg = "#94661c" }
+perm_write      = { fg = "#c23652" }
+perm_exec       = { fg = "#3d7a50" }
+progress_label  = { fg = "#2a2230", bold = true }
+progress_normal = { fg = "#c2357e", bg = "#efe8f3" }
+progress_error  = { fg = "#c23652", bg = "#efe8f3" }
+
+[which]
+mask            = { bg = "#efe8f3" }
+cand            = { fg = "#237a88" }
+rest            = { fg = "#625873" }
+desc            = { fg = "#c2357e" }
+separator_style = { fg = "#8277a5" }
+
+[confirm]
+border  = { fg = "#c2357e" }
+title   = { fg = "#c2357e" }
+btn_yes = { fg = "#fbf8fc", bg = "#c2357e" }
+
+[spot]
+border   = { fg = "#c2357e" }
+title    = { fg = "#c2357e" }
+tbl_col  = { fg = "#2f608e" }
+tbl_cell = { fg = "#94661c", reversed = true }
+
+[notify]
+title_info  = { fg = "#3d7a50" }
+title_warn  = { fg = "#94661c" }
+title_error = { fg = "#c23652" }
+
+[pick]
+border = { fg = "#c2357e" }
+active = { fg = "#c2357e", bold = true }
+
+[input]
+border   = { fg = "#c2357e" }
+selected = { bg = "#ddd2e8" }
+
+[cmp]
+border = { fg = "#c2357e" }
+active = { bg = "#ddd2e8", bold = true }
+
+[tasks]
+border  = { fg = "#c2357e" }
+hovered = { fg = "#c2357e", underline = true }
+
+[help]
+on      = { fg = "#237a88" }
+run     = { fg = "#c2357e" }
+hovered = { bg = "#ddd2e8", bold = true }
+footer  = { fg = "#fbf8fc", bg = "#625873" }
+
+[filetype]
+rules = [
+	# Images
+	{ mime = "image/*", fg = "#94661c" },
+	# Media
+	{ mime = "{audio,video}/*", fg = "#853b53" },
+	# Archives
+	{ mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#c23652" },
+	# Documents
+	{ mime = "application/{pdf,doc,rtf}", fg = "#237a88" },
+	# Special files
+	{ name = "*", is = "orphan", bg = "#d9566f" },
+	{ name = "*", is = "exec", fg = "#3d7a50" },
+	# Dummy files
+	{ name = "*", is = "dummy", bg = "#d9566f" },
+	{ name = "*/", is = "dummy", bg = "#d9566f" },
+	# Fallback
+	{ name = "*", fg = "#2a2230" },
+	{ name = "*/", fg = "#2f608e" },
+]

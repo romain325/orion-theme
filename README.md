@@ -63,4 +63,5 @@ Each folder has a `USAGE.md` with setup steps.
 - [eza](eza/USAGE.md): `eza/orion.yml`, `eza/pif.yml` (link as `~/.config/eza/theme.yml`)
 - [kitty](kitty/USAGE.md): `kitty/Orion.conf`, `kitty/Pif.conf`, apply with `kitten themes Orion`
 - [fumadocs](fumadocs/USAGE.md): `fumadocs/orion.css` (Pif light + Orion dark), replaces the `neutral.css` preset
+- [shiki](shiki/USAGE.md): `shiki/orion.json`, `shiki/pif.json`
 - [yazi](yazi/USAGE.md): flavors `yazi/orion.yazi`, `yazi/pif.yazi` (code preview needs bat port)

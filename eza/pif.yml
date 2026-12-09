@@ -1,0 +1,103 @@
+# Pif (light Orion) theme for eza (theme.yml). Hex values from ../palette-pif.json.
+colourful: true
+
+filekinds:
+  normal: {foreground: "#2a2230"}
+  directory: {foreground: "#2f608e", is_bold: true}
+  symlink: {foreground: "#237a88"}
+  pipe: {foreground: "#94661c"}
+  block_device: {foreground: "#ad7a26", is_bold: true}
+  char_device: {foreground: "#94661c"}
+  socket: {foreground: "#c2357e"}
+  special: {foreground: "#d4559a"}
+  executable: {foreground: "#3d7a50", is_bold: true}
+  mount_point: {foreground: "#2f608e", is_bold: true, is_underline: true}
+
+perms:
+  user_read: {foreground: "#ad7a26", is_bold: true}
+  user_write: {foreground: "#d9566f", is_bold: true}
+  user_execute_file: {foreground: "#4f9064", is_bold: true, is_underline: true}
+  user_execute_other: {foreground: "#4f9064", is_bold: true}
+  group_read: {foreground: "#94661c"}
+  group_write: {foreground: "#c23652"}
+  group_execute: {foreground: "#3d7a50"}
+  other_read: {foreground: "#94661c"}
+  other_write: {foreground: "#c23652"}
+  other_execute: {foreground: "#3d7a50"}
+  special_user_file: {foreground: "#c2357e"}
+  special_other: {foreground: "#d4559a"}
+  attribute: {foreground: "#625873"}
+
+# Size grows from muted to hot: bytes, kilo, mega, giga, huge.
+size:
+  major: {foreground: "#3d7a50"}
+  minor: {foreground: "#4f9064"}
+  number_byte: {foreground: "#625873"}
+  number_kilo: {foreground: "#3d7a50"}
+  number_mega: {foreground: "#94661c"}
+  number_giga: {foreground: "#c2357e"}
+  number_huge: {foreground: "#c23652", is_bold: true}
+  unit_byte: {foreground: "#8277a5"}
+  unit_kilo: {foreground: "#3d7a50"}
+  unit_mega: {foreground: "#94661c"}
+  unit_giga: {foreground: "#c2357e"}
+  unit_huge: {foreground: "#c23652"}
+
+users:
+  user_you: {foreground: "#ad7a26", is_bold: true}
+  user_root: {foreground: "#c23652", is_bold: true}
+  user_other: {foreground: "#625873"}
+  group_yours: {foreground: "#94661c"}
+  group_root: {foreground: "#c23652"}
+  group_other: {foreground: "#8277a5"}
+
+links:
+  normal: {foreground: "#d9566f", is_bold: true}
+  multi_link_file: {foreground: "#fbf8fc", background: "#d9566f"}
+
+git:
+  new: {foreground: "#3d7a50"}
+  modified: {foreground: "#94661c"}
+  deleted: {foreground: "#c23652"}
+  renamed: {foreground: "#c2357e"}
+  ignored: {foreground: "#8277a5"}
+  conflicted: {foreground: "#d9566f", is_bold: true}
+
+git_repo:
+  branch_main: {foreground: "#3d7a50"}
+  branch_other: {foreground: "#c2357e"}
+  git_clean: {foreground: "#3d7a50"}
+  git_dirty: {foreground: "#94661c"}
+
+security_context:
+  none: {foreground: "#625873"}
+  selinux:
+    colon: {foreground: "#8277a5"}
+    user: {foreground: "#2f608e"}
+    role: {foreground: "#d4559a"}
+    typ: {foreground: "#237a88"}
+    range: {foreground: "#853b53"}
+
+file_type:
+  image: {foreground: "#c2357e"}
+  video: {foreground: "#d4559a"}
+  music: {foreground: "#853b53"}
+  crypto: {foreground: "#ad7a26"}
+  document: {foreground: "#368ec4"}
+  compressed: {foreground: "#d9566f"}
+  temp: {foreground: "#8277a5"}
+  compiled: {foreground: "#8277a5"}
+  build: {foreground: "#94661c", is_bold: true, is_underline: true}
+  source: {foreground: "#2f8fa0"}
+
+punctuation: {foreground: "#8277a5"}
+date: {foreground: "#368ec4"}
+inode: {foreground: "#8277a5"}
+blocks: {foreground: "#237a88"}
+header: {foreground: "#2a2230", is_underline: true}
+octal: {foreground: "#c2357e"}
+flags: {foreground: "#853b53"}
+symlink_path: {foreground: "#2f8fa0"}
+control_char: {foreground: "#d9566f"}
+broken_symlink: {foreground: "#c23652"}
+broken_path_overlay: {is_underline: true}
